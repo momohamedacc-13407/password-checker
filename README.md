@@ -5,7 +5,7 @@ A simple Python tool that checks password strength.
 ## Features 
 - Detects common passwords
 - Weak: less than 8 characters
-- Strong: 12+ characters, anumber and a capital letter
+- Strong: 12+ characters, a number and a capital letter
 - Medium: everything else
 - 3 tries, stops early on a strong password
 
